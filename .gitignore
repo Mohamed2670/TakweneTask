@@ -4,8 +4,8 @@
 **/dist/
 .vs/
 *.user
-.env
-.env.*
 !.env.example
 **/appsettings.Local.json
 *.log
+.env
+.env.*
